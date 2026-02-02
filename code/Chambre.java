@@ -10,6 +10,15 @@ public class Chambre {
     public void Disponibilite(Boolean disponible){
         this.disponible = disponible;
     }
+    public Integer getNumero() {
+        return numero;
+    }
+    public String getType() {
+        return type;
+    }
+    public Boolean getDisponible() {
+        return disponible;
+    }
     public void afficherChambresDisponibles(){
         if (this.disponible == true){
             System.out.println("Le chambre " + this.numero + " est disponible !");

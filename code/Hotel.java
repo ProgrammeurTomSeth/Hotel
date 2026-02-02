@@ -8,4 +8,13 @@ public class Hotel {
         this.emplacement = emplacement;
         this.pays = pays;
     }
+    public String getNom() {
+        return nom;
+    }
+    public String getEmplacement() {
+        return emplacement;
+    }
+    public String getPays() {
+        return pays;
+    }
 }

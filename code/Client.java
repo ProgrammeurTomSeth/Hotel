@@ -6,5 +6,10 @@ public class Client {
         this.nom = nom;
         this.mail = mail;
     }
-
+    public String getNom() {
+        return nom;
+    }
+    public String getMail() {
+        return mail;
+    }
 }
